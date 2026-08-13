@@ -68,13 +68,13 @@ Analyzes:
 ## 📷 Dashboard Preview
 
 ### Airline Customer Overview
-![Airline Customer Overview](Airline-Customer-Overview.png)
+![Airline Customer Overview](Airline-Customer-Overview.PNG)
 
 ### Airline Performance
-![Airline Performance](Airline-Performance.png)
+![Airline Performance](Airline-Performance.PNG)
 
 ### Customer Insights
-![Customer Insights](Customer-Insights.png)
+![Customer Insights](Customer-Insights.PNG)
 
 ## 🌱 Key Learning
 
